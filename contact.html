@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Bella Beauty Parlour</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-gem me-2"></i>Bella Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="booking.html">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Get in Touch</h1>
+                    <p class="lead mb-4">Have questions or want to schedule an appointment? We'd love to hear from you! Contact us today and let us help you achieve your beauty goals.</p>
+                    <div class="d-flex gap-3">
+                        <a href="booking.html" class="btn btn-primary btn-lg">Book Appointment</a>
+                        <a href="tel:+15551234567" class="btn btn-outline-primary btn-lg">Call Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="assets/images/contact-hero.jpg" alt="Contact Us" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="contact-info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <i class="fas fa-map-marker-alt text-primary fa-3x mb-3"></i>
+                        <h5 class="fw-bold mb-2">Visit Us</h5>
+                        <p class="text-muted mb-0">123 Beauty Street<br>City, State 12345<br>United States</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <i class="fas fa-phone text-primary fa-3x mb-3"></i>
+                        <h5 class="fw-bold mb-2">Call Us</h5>
+                        <p class="text-muted mb-2">Phone: <a href="tel:+15551234567" class="text-primary">(555) 123-4567</a></p>
+                        <p class="text-muted mb-0">WhatsApp: <a href="https://wa.me/15551234567" class="text-primary">(555) 123-4567</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <i class="fas fa-envelope text-primary fa-3x mb-3"></i>
+                        <h5 class="fw-bold mb-2">Email Us</h5>
+                        <p class="text-muted mb-2">General: <a href="mailto:info@bellabeauty.com" class="text-primary">info@bellabeauty.com</a></p>
+                        <p class="text-muted mb-0">Bookings: <a href="mailto:booking@bellabeauty.com" class="text-primary">booking@bellabeauty.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="contactName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="contactName" name="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="contactEmail" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="contactEmail" name="email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="contactPhone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="contactPhone" name="phone">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="contactSubject" class="form-label">Subject *</label>
+                                <select class="form-select" id="contactSubject" name="subject" required>
+                                    <option value="">Select a subject...</option>
+                                    <option value="appointment">Appointment Inquiry</option>
+                                    <option value="services">Service Information</option>
+                                    <option value="pricing">Pricing Question</option>
+                                    <option value="complaint">Complaint</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="contactMessage" class="form-label">Message *</label>
+                                <textarea class="form-control" id="contactMessage" name="message" rows="5" placeholder="Please tell us how we can help you..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="contactConsent" name="consent" required>
+                                    <label class="form-check-label" for="contactConsent">
+                                        I agree to be contacted regarding my inquiry *
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Find Us</h2>
+                    <div class="map-container rounded-4 overflow-hidden shadow-sm mb-4">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890!2d-74.0059!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjEiTiA3NMKwMDAnMjEuMiJX!5e0!3m2!1sen!2sus!4v1234567890" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="location-details">
+                        <h5 class="fw-bold mb-3">Location Details</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-car text-primary me-2"></i>Free parking available</li>
+                            <li class="mb-2"><i class="fas fa-subway text-primary me-2"></i>2 blocks from Metro Station</li>
+                            <li class="mb-2"><i class="fas fa-bus text-primary me-2"></i>Bus stop directly outside</li>
+                            <li class="mb-2"><i class="fas fa-wheelchair text-primary me-2"></i>Wheelchair accessible</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold text-center mb-5">Business Hours</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="hours-card bg-white p-4 rounded-4 shadow-sm">
+                                <h5 class="fw-bold mb-3 text-primary">Regular Hours</h5>
+                                <ul class="list-unstyled">
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Monday</span>
+                                        <span class="fw-bold">9:00 AM - 7:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Tuesday</span>
+                                        <span class="fw-bold">9:00 AM - 7:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Wednesday</span>
+                                        <span class="fw-bold">9:00 AM - 7:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Thursday</span>
+                                        <span class="fw-bold">9:00 AM - 7:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Friday</span>
+                                        <span class="fw-bold">9:00 AM - 7:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between mb-2">
+                                        <span>Saturday</span>
+                                        <span class="fw-bold">9:00 AM - 6:00 PM</span>
+                                    </li>
+                                    <li class="d-flex justify-content-between">
+                                        <span>Sunday</span>
+                                        <span class="fw-bold text-muted">Closed</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="hours-card bg-white p-4 rounded-4 shadow-sm">
+                                <h5 class="fw-bold mb-3 text-primary">Holiday Hours</h5>
+                                <div class="alert alert-info">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    <strong>Holiday Schedule:</strong> We may have modified hours during holidays. Please call ahead to confirm our schedule.
+                                </div>
+                                <div class="alert alert-warning">
+                                    <i class="fas fa-exclamation-triangle me-2"></i>
+                                    <strong>Last appointments:</strong> We stop taking new appointments 1 hour before closing.
+                                </div>
+                                <div class="mt-3">
+                                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold text-center mb-5">Frequently Asked Questions</h2>
+                    <div class="accordion" id="contactFaqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1">
+                                    How do I book an appointment?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse1" class="accordion-collapse collapse show" data-bs-parent="#contactFaqAccordion">
+                                <div class="accordion-body">
+                                    You can book an appointment through our online booking system, call us at (555) 123-4567, or visit us in person. We recommend booking in advance to secure your preferred time slot.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2">
+                                    Do you accept walk-ins?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse2" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion">
+                                <div class="accordion-body">
+                                    While we prefer appointments, we do accept walk-ins based on availability. However, appointment clients always have priority, so there may be a wait time.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3">
+                                    What payment methods do you accept?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse3" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion">
+                                <div class="accordion-body">
+                                    We accept cash, all major credit cards (Visa, MasterCard, American Express), and digital payments including Apple Pay and Google Pay.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4">
+                                    Is parking available?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse4" class="accordion-collapse collapse" data-bs-parent="#contactFaqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We offer free parking for our clients in the lot behind our building. There's also street parking available, and we're easily accessible by public transportation.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Ready to Experience Bella Beauty?</h2>
+                    <p class="lead mb-4">Don't wait any longer! Book your appointment today and let our expert team help you achieve the look you've always wanted.</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <a href="booking.html" class="btn btn-light btn-lg">Book Now</a>
+                        <a href="tel:+15551234567" class="btn btn-outline-light btn-lg">Call Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-gem me-2"></i>Bella Beauty
+                    </h5>
+                    <p class="mb-3">Your premier destination for luxury beauty services. We're committed to helping you look and feel your best.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Hair Styling</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Facial Treatments</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Manicure & Pedicure</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Bridal Packages</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Massage Therapy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>123 Beauty Street, City, State 12345</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i>(555) 123-4567</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@bellabeauty.com</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2"></i>Mon-Sat: 9AM-7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Bella Beauty Parlour. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

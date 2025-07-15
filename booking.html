@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Bella Beauty Parlour</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-gem me-2"></i>Bella Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="booking.html">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Book Your Appointment</h1>
+                    <p class="lead mb-4">Schedule your beauty appointment with our expert professionals. Choose your service, pick a convenient time, and let us take care of the rest.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="assets/images/booking-hero.jpg" alt="Book Appointment" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="row mb-4">
+                            <div class="col-12 text-center">
+                                <h2 class="fw-bold mb-3">Book Your Appointment</h2>
+                                <p class="text-muted">Fill out the form below to schedule your beauty appointment</p>
+                            </div>
+                        </div>
+
+                        <!-- Personal Information -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <h4 class="fw-bold mb-3"><i class="fas fa-user text-primary me-2"></i>Personal Information</h4>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" class="form-control" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" class="form-control" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-control" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <!-- Service Selection -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <h4 class="fw-bold mb-3"><i class="fas fa-cut text-primary me-2"></i>Service Selection</h4>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="serviceSelect" class="form-label">Choose Service *</label>
+                                <select class="form-select" id="serviceSelect" name="service" required>
+                                    <option value="">Select a service...</option>
+                                    <optgroup label="Hair Services">
+                                        <option value="haircut" data-price="65">Hair Cut & Style - $65</option>
+                                        <option value="haircolor" data-price="160">Hair Coloring - $160</option>
+                                        <option value="hairtreatment" data-price="115">Hair Treatment - $115</option>
+                                    </optgroup>
+                                    <optgroup label="Facial Services">
+                                        <option value="classicfacial" data-price="75">Classic Facial - $75</option>
+                                        <option value="antiagingfacial" data-price="120">Anti-Aging Facial - $120</option>
+                                        <option value="hydratingfacial" data-price="95">Hydrating Facial - $95</option>
+                                    </optgroup>
+                                    <optgroup label="Nail Services">
+                                        <option value="manicure" data-price="35">Classic Manicure - $35</option>
+                                        <option value="pedicure" data-price="45">Classic Pedicure - $45</option>
+                                        <option value="gelmanicure" data-price="55">Gel Manicure - $55</option>
+                                    </optgroup>
+                                    <optgroup label="Bridal Packages">
+                                        <option value="basicbridal" data-price="200">Basic Bridal Package - $200</option>
+                                        <option value="premiumbridal" data-price="350">Premium Bridal Package - $350</option>
+                                        <option value="luxurybridal" data-price="500">Luxury Bridal Package - $500</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="specialist" class="form-label">Preferred Specialist</label>
+                                <select class="form-select" id="specialist" name="specialist">
+                                    <option value="">No preference</option>
+                                    <option value="sarah">Sarah Johnson - Senior Stylist</option>
+                                    <option value="emily">Emily Davis - Hair Color Specialist</option>
+                                    <option value="michelle">Michelle Brown - Facial Expert</option>
+                                    <option value="jessica">Jessica Wilson - Nail Artist</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <div id="priceDisplay" class="alert alert-info" style="display: none;">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    <span id="priceText">Price will be displayed here</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Date & Time Selection -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <h4 class="fw-bold mb-3"><i class="fas fa-calendar text-primary me-2"></i>Date & Time Selection</h4>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="appointmentDate" class="form-label">Preferred Date *</label>
+                                <input type="date" class="form-control" id="appointmentDate" name="appointmentDate" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Select Time Slot *</label>
+                                <div class="row g-2">
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="09:00">9:00 AM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="10:00">10:00 AM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="11:00">11:00 AM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="12:00">12:00 PM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="13:00">1:00 PM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="14:00">2:00 PM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="15:00">3:00 PM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="16:00">4:00 PM</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="time-slot" data-time="17:00">5:00 PM</div>
+                                    </div>
+                                </div>
+                                <input type="hidden" id="selectedTime" name="selectedTime">
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <h4 class="fw-bold mb-3"><i class="fas fa-comment text-primary me-2"></i>Special Requests</h4>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label for="specialRequests" class="form-label">Any special requests or notes?</label>
+                                <textarea class="form-control" id="specialRequests" name="specialRequests" rows="3" placeholder="Please let us know if you have any allergies, special requirements, or additional requests..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div class="row mb-4">
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="termsAccepted" name="termsAccepted" required>
+                                    <label class="form-check-label" for="termsAccepted">
+                                        I agree to the <a href="#" class="text-primary">terms and conditions</a> and <a href="#" class="text-primary">cancellation policy</a> *
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="marketingConsent" name="marketingConsent">
+                                    <label class="form-check-label" for="marketingConsent">
+                                        I would like to receive promotional emails and beauty tips
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="row">
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg px-5">
+                                    <i class="fas fa-calendar-check me-2"></i>Book Appointment
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Information -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                                <i class="fas fa-clock text-primary fa-3x mb-3"></i>
+                                <h5 class="fw-bold mb-2">Flexible Scheduling</h5>
+                                <p class="text-muted">We offer flexible appointment times to fit your busy schedule.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                                <i class="fas fa-shield-alt text-primary fa-3x mb-3"></i>
+                                <h5 class="fw-bold mb-2">Safe & Hygienic</h5>
+                                <p class="text-muted">All equipment is sanitized and we follow strict hygiene protocols.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="info-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                                <i class="fas fa-undo text-primary fa-3x mb-3"></i>
+                                <h5 class="fw-bold mb-2">Easy Cancellation</h5>
+                                <p class="text-muted">Need to reschedule? Cancel or modify your appointment up to 24 hours in advance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold text-center mb-5">Frequently Asked Questions</h2>
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                    What should I expect during my first visit?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    During your first visit, we'll conduct a consultation to understand your needs and preferences. Our specialist will discuss your desired look, assess your hair/skin condition, and recommend the best treatments for you.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                    How far in advance should I book my appointment?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We recommend booking at least 1-2 weeks in advance, especially for popular time slots and specialized services. For bridal packages, we suggest booking 2-3 months ahead.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                    What is your cancellation policy?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    You can cancel or reschedule your appointment up to 24 hours in advance without any charges. Late cancellations or no-shows may incur a fee equivalent to 50% of the service cost.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                                    Do you offer group bookings or party packages?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We offer special group rates for parties of 3 or more. Contact us directly to discuss customized packages for birthdays, bachelorette parties, or special events.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-gem me-2"></i>Bella Beauty
+                    </h5>
+                    <p class="mb-3">Your premier destination for luxury beauty services. We're committed to helping you look and feel your best.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Hair Styling</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Facial Treatments</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Manicure & Pedicure</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Bridal Packages</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Massage Therapy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>123 Beauty Street, City, State 12345</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i>(555) 123-4567</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@bellabeauty.com</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2"></i>Mon-Sat: 9AM-7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Bella Beauty Parlour. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

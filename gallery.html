@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Bella Beauty Parlour</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-gem me-2"></i>Bella Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="booking.html">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Our Work Gallery</h1>
+                    <p class="lead mb-4">Explore our portfolio of stunning transformations and beautiful work. See how we've helped our clients achieve their beauty goals through our professional services.</p>
+                    <a href="booking.html" class="btn btn-primary btn-lg">Book Your Transformation</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="assets/images/gallery-hero.jpg" alt="Gallery" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="fw-bold mb-3">Filter by Category</h2>
+                    <div class="gallery-filter">
+                        <button class="btn btn-outline-primary active me-2 mb-2" data-filter="all">All Work</button>
+                        <button class="btn btn-outline-primary me-2 mb-2" data-filter="hair">Hair Styling</button>
+                        <button class="btn btn-outline-primary me-2 mb-2" data-filter="facial">Facial Treatments</button>
+                        <button class="btn btn-outline-primary me-2 mb-2" data-filter="nails">Nail Art</button>
+                        <button class="btn btn-outline-primary me-2 mb-2" data-filter="bridal">Bridal Makeover</button>
+                        <button class="btn btn-outline-primary me-2 mb-2" data-filter="makeup">Makeup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4" id="galleryGrid">
+                <!-- Hair Styling -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="hair">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/hair-1.jpg" alt="Hair Transformation" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Hair Color Transformation</h5>
+                            <p class="text-white-50">Beautiful blonde balayage</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="hair">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/hair-2.jpg" alt="Hair Styling" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Wedding Hair Style</h5>
+                            <p class="text-white-50">Elegant updo for special occasions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="hair">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/hair-3.jpg" alt="Hair Cut" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Modern Bob Cut</h5>
+                            <p class="text-white-50">Chic and contemporary styling</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facial Treatments -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="facial">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/facial-1.jpg" alt="Facial Treatment" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Glowing Skin Facial</h5>
+                            <p class="text-white-50">Hydrating and brightening treatment</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="facial">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/facial-2.jpg" alt="Anti-Aging Facial" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Anti-Aging Treatment</h5>
+                            <p class="text-white-50">Rejuvenating skincare therapy</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="facial">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/facial-3.jpg" alt="Facial Massage" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Relaxing Facial Massage</h5>
+                            <p class="text-white-50">Therapeutic face treatment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nail Art -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="nails">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/nails-1.jpg" alt="Nail Art" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Artistic Nail Design</h5>
+                            <p class="text-white-50">Creative nail art patterns</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="nails">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/nails-2.jpg" alt="Gel Manicure" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Gel Manicure</h5>
+                            <p class="text-white-50">Long-lasting nail polish</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="nails">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/nails-3.jpg" alt="French Manicure" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Classic French Manicure</h5>
+                            <p class="text-white-50">Timeless elegant style</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bridal Makeover -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="bridal">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/bridal-1.jpg" alt="Bridal Makeover" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Bridal Transformation</h5>
+                            <p class="text-white-50">Complete bridal package</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="bridal">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/bridal-2.jpg" alt="Wedding Makeup" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Wedding Day Makeup</h5>
+                            <p class="text-white-50">Elegant bridal look</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="bridal">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/bridal-3.jpg" alt="Bridal Hair" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Bridal Hair Styling</h5>
+                            <p class="text-white-50">Romantic wedding hairstyle</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Makeup -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="makeup">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/makeup-1.jpg" alt="Evening Makeup" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Evening Makeup</h5>
+                            <p class="text-white-50">Glamorous party look</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="makeup">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/makeup-2.jpg" alt="Natural Makeup" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Natural Day Makeup</h5>
+                            <p class="text-white-50">Fresh and natural look</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="makeup">
+                    <div class="gallery-card">
+                        <img src="assets/images/gallery/makeup-3.jpg" alt="Dramatic Makeup" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white">Dramatic Eye Makeup</h5>
+                            <p class="text-white-50">Bold and striking style</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Before & After Transformations</h2>
+                    <p class="lead">See the incredible transformations our clients have experienced</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="before-after-card bg-white rounded-4 shadow-sm p-4">
+                        <h5 class="fw-bold mb-3 text-center">Hair Color Transformation</h5>
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="before-after-image">
+                                    <img src="assets/images/before-after/before-1.jpg" alt="Before" class="img-fluid rounded-3">
+                                    <div class="image-label">Before</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="before-after-image">
+                                    <img src="assets/images/before-after/after-1.jpg" alt="After" class="img-fluid rounded-3">
+                                    <div class="image-label">After</div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-muted mt-3 mb-0">Complete hair color transformation with highlights and lowlights</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="before-after-card bg-white rounded-4 shadow-sm p-4">
+                        <h5 class="fw-bold mb-3 text-center">Facial Glow Treatment</h5>
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="before-after-image">
+                                    <img src="assets/images/before-after/before-2.jpg" alt="Before" class="img-fluid rounded-3">
+                                    <div class="image-label">Before</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="before-after-image">
+                                    <img src="assets/images/before-after/after-2.jpg" alt="After" class="img-fluid rounded-3">
+                                    <div class="image-label">After</div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-muted mt-3 mb-0">Hydrating facial treatment for radiant, glowing skin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">What Our Clients Say</h2>
+                    <p class="lead">Hear from our satisfied clients about their experiences</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"The hair transformation was incredible! I've never felt so confident. The team at Bella Beauty really knows what they're doing."</p>
+                        <div class="d-flex align-items-center">
+                            <img src="assets/images/testimonial-1.jpg" alt="Client" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="fw-bold mb-0">Amanda Rodriguez</h6>
+                                <small class="text-muted">Hair Styling Client</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"My bridal makeover was absolutely perfect! Everyone at my wedding couldn't stop complimenting my look. Thank you, Bella Beauty!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="assets/images/testimonial-2.jpg" alt="Client" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="fw-bold mb-0">Jessica Park</h6>
+                                <small class="text-muted">Bridal Client</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="mb-3">"The facial treatment left my skin glowing for weeks! I've never had such professional and caring service. Highly recommended!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="assets/images/testimonial-3.jpg" alt="Client" class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="fw-bold mb-0">Maria Thompson</h6>
+                                <small class="text-muted">Skincare Client</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Ready for Your Own Transformation?</h2>
+                    <p class="lead mb-4">Join the hundreds of satisfied clients who have experienced the magic of Bella Beauty. Book your appointment today!</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <a href="booking.html" class="btn btn-light btn-lg">Book Now</a>
+                        <a href="services.html" class="btn btn-outline-light btn-lg">View Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-gem me-2"></i>Bella Beauty
+                    </h5>
+                    <p class="mb-3">Your premier destination for luxury beauty services. We're committed to helping you look and feel your best.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Hair Styling</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Facial Treatments</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Manicure & Pedicure</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Bridal Packages</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Massage Therapy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>123 Beauty Street, City, State 12345</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i>(555) 123-4567</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@bellabeauty.com</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2"></i>Mon-Sat: 9AM-7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Bella Beauty Parlour. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Gallery filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.gallery-filter button');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter gallery items
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            item.style.opacity = '1';
+                        } else {
+                            item.style.display = 'none';
+                            item.style.opacity = '0';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
